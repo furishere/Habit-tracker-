@@ -8,14 +8,14 @@ export interface CategoryMeta {
 }
 
 export const HABIT_CATEGORIES: CategoryMeta[] = [
-  { id: 'health', label: 'Health', icon: 'heart', color: '#EF4444' },
-  { id: 'fitness', label: 'Fitness', icon: 'barbell', color: '#F97316' },
-  { id: 'mindfulness', label: 'Mindfulness', icon: 'leaf', color: '#10B981' },
-  { id: 'learning', label: 'Learning', icon: 'book', color: '#3B82F6' },
-  { id: 'productivity', label: 'Productivity', icon: 'flash', color: '#8B5CF6' },
-  { id: 'finance', label: 'Finance', icon: 'wallet', color: '#14B8A6' },
-  { id: 'social', label: 'Social', icon: 'people', color: '#EC4899' },
-  { id: 'other', label: 'Other', icon: 'sparkles', color: '#6366F1' },
+  { id: 'health', label: 'Health', icon: 'heart', color: '#FF5C77' },
+  { id: 'fitness', label: 'Fitness', icon: 'barbell', color: '#FF8A3D' },
+  { id: 'mindfulness', label: 'Mindfulness', icon: 'leaf', color: '#2EC4B6' },
+  { id: 'learning', label: 'Learning', icon: 'book', color: '#38BDF8' },
+  { id: 'productivity', label: 'Productivity', icon: 'flash', color: '#A78BFA' },
+  { id: 'finance', label: 'Finance', icon: 'wallet', color: '#FFB703' },
+  { id: 'social', label: 'Social', icon: 'people', color: '#F472B6' },
+  { id: 'other', label: 'Other', icon: 'sparkles', color: '#60A5FA' },
 ];
 
 export const HABIT_FREQUENCIES: { id: HabitFrequency; label: string; short: string }[] = [
@@ -26,14 +26,14 @@ export const HABIT_FREQUENCIES: { id: HabitFrequency; label: string; short: stri
 ];
 
 export const HABIT_COLORS = [
-  '#6366F1',
-  '#3B82F6',
-  '#10B981',
-  '#F97316',
-  '#EF4444',
-  '#EC4899',
-  '#8B5CF6',
-  '#14B8A6',
+  '#2EC4B6',
+  '#38BDF8',
+  '#A78BFA',
+  '#FF8A3D',
+  '#FF5C77',
+  '#F472B6',
+  '#FFB703',
+  '#34D399',
 ];
 
 export function getCategoryMeta(category: HabitCategory): CategoryMeta {
