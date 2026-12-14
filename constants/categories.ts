@@ -26,14 +26,14 @@ export const HABIT_FREQUENCIES: { id: HabitFrequency; label: string; short: stri
 ];
 
 export const HABIT_COLORS = [
-  '#2EC4B6',
-  '#38BDF8',
-  '#A78BFA',
-  '#FF8A3D',
-  '#FF5C77',
-  '#F472B6',
-  '#FFB703',
-  '#34D399',
+  '#3B82F6',
+  '#2563EB',
+  '#0EA5E9',
+  '#22C55E',
+  '#F59E0B',
+  '#EF4444',
+  '#8B5CF6',
+  '#EC4899',
 ];
 
 export function getCategoryMeta(category: HabitCategory): CategoryMeta {
